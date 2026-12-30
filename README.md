@@ -1,6 +1,6 @@
 # Google Product Strategy Cases
 
-Four independent product proposals by **Ashokkumar S** (November 2026).  
+Four independent product proposals by **Ashok Kumar S** (November 2026).  
 *Concept work written from an outside observer's point of view. Not affiliated with or endorsed by Google.*
 
 [![Live Case Studies](https://img.shields.io/badge/Live_Reading_Portal-GitHub_Pages-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ashokkumarone.github.io/Google-Product-Strategy-Cases/)
@@ -219,7 +219,7 @@ An OTT-branded Couple Pack, powered by Google Meet, that lets two people in diff
 ---
 
 ## About the Author
-**Ashokkumar S**  
+**Ashok Kumar S**  
 Associate Product Manager · Product Analyst  
 - [LinkedIn Profile](https://linkedin.com/in/ashokkumarone)  
 - [GitHub Profile](https://github.com/ashokkumarone)  
